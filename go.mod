@@ -1,3 +1,3 @@
-module github.com/52labs/everloop
+module github.com/execution-associates/everloop
 
 go 1.25.3
